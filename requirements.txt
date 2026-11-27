@@ -1,0 +1,6 @@
+crewai
+crewai-tools
+tavily-python
+pydantic
+python-dotenv
+streamlit
