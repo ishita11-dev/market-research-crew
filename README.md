@@ -3,17 +3,7 @@
 A collaborative two-agent AI workflow that automates live web market research and synthesizes structured executive briefings in JSON and Markdown formats.
 
 ## 🏗️ Architecture & Workflow
-```text
-Topic Input ──▶ [Senior Market Researcher] (Tavily Live Search + max_iter Guardrail)
-│
-▼
-[Lead Business Analyst] (No External Tools -> Grounded Synthesis)
-│
-▼
-[Pydantic Schema & Validation Guardrail]
-│
-▼
-Structured JSON + Executive Markdown Report
+```
 ## 🛠️ Tech Stack
 - **Agent Orchestration:** CrewAI (`Process.sequential`)
 - **Schema & Guardrails:** Pydantic `BaseModel` & custom task validation callbacks
@@ -28,12 +18,5 @@ Structured JSON + Executive Markdown Report
 
 ## 🚀 Run Locally
 1. Install dependencies:
-bash
-pip install -r requirements.txt
 2. Create a `.env` file in the root directory:
-env
-GEMINI_API_KEY=your_gemini_api_key
-TAVILY_API_KEY=your_tavily_api_key
 3. Launch the app:
-bash
-streamlit run app.py
